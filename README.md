@@ -89,3 +89,9 @@ curl -X POST http://127.0.0.1:8000/orchestrate \
 ## Compliance boundary
 
 The MVP deliberately rejects prohibited requests such as order brushing, fake transactions, and attempts to bypass platform risk controls. Store-changing and money-changing actions should remain draft-only until an approval service is added.
+
+## Private Deployment / Customization
+
+For ecommerce operation agent customization, private deployment, workflow integration, or business automation consulting, scan WeChat to contact me.
+
+<img src="assets/wechat-qr.png" alt="WeChat QR code" width="220" />
