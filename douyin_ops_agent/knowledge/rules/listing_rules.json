@@ -1,0 +1,37 @@
+[
+  {
+    "id": "listing_main_image_001",
+    "module": "商品上架",
+    "rule_type": "规格约束",
+    "severity": "medium",
+    "content": {
+      "allowed_sizes": ["800x800", "750x1000"],
+      "message": "主图尺寸必须为 800x800 或 750x1000"
+    },
+    "source": "SOP-沐川-2026-01-15",
+    "last_update": "2026-01-15"
+  },
+  {
+    "id": "listing_white_image_001",
+    "module": "商品上架",
+    "rule_type": "规格约束",
+    "severity": "medium",
+    "content": {
+      "product_ratio_min": 0.8,
+      "message": "白底图产品占比必须不低于 80%"
+    },
+    "source": "SOP-沐川-2026-01-15",
+    "last_update": "2026-01-15"
+  },
+  {
+    "id": "listing_forbidden_absolute_001",
+    "module": "商品上架",
+    "rule_type": "违规词",
+    "severity": "high",
+    "content": {
+      "words": ["最安全", "第一", "顶级", "永不破损", "绝对无毒", "全网最低价"]
+    },
+    "source": "SOP-沐川-2026-01-15",
+    "last_update": "2026-01-15"
+  }
+]

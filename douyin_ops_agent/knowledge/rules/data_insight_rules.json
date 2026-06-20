@@ -1,0 +1,43 @@
+[
+  {
+    "id": "data_gmv_drop_001",
+    "module": "数据洞察",
+    "rule_type": "异常告警",
+    "severity": "high",
+    "content": {
+      "metric": "gmv",
+      "baseline": "7d_avg",
+      "drop_threshold": 0.3,
+      "message": "GMV 较近 7 日均值下滑超过 30%"
+    },
+    "source": "Douyin Ops Agent MVP",
+    "last_update": "2026-05-16"
+  },
+  {
+    "id": "data_experience_score_001",
+    "module": "数据洞察",
+    "rule_type": "异常告警",
+    "severity": "medium",
+    "content": {
+      "metric": "experience_score",
+      "threshold": 4.6,
+      "message": "体验分低于 4.6"
+    },
+    "source": "Douyin Ops Agent MVP",
+    "last_update": "2026-05-16"
+  },
+  {
+    "id": "data_ctr_drop_001",
+    "module": "数据洞察",
+    "rule_type": "异常告警",
+    "severity": "medium",
+    "content": {
+      "metric": "ctr",
+      "baseline": "7d_avg",
+      "drop_threshold": 0.25,
+      "message": "点击率较近 7 日均值下滑超过 25%"
+    },
+    "source": "Douyin Ops Agent MVP",
+    "last_update": "2026-05-16"
+  }
+]
