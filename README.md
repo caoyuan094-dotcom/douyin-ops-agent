@@ -2,9 +2,25 @@
 
 > Commercial use: this repository is published for portfolio/demo evaluation. Commercial use or resale requires written permission. See `COMMERCIAL_USE.md`.
 
-## Screenshot
+## Screenshots
 
 ![Douyin Ops Agent dashboard](assets/screenshots/dashboard.png)
+
+**Workflow console**
+
+![Douyin Ops Agent workflow console](assets/screenshots/workflow-console.png)
+
+**Data insight result**
+
+![Douyin Ops Agent data insight result](assets/screenshots/data-insight-result.png)
+
+**Listing compliance result**
+
+![Douyin Ops Agent listing compliance result](assets/screenshots/listing-compliance-result.png)
+
+**Swagger API debugger**
+
+![Douyin Ops Agent Swagger API](assets/screenshots/swagger-api.png)
 
 This repository is the first runnable scaffold for the Douyin Ops Agent landing plan.
 
