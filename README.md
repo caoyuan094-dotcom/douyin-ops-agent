@@ -2,6 +2,9 @@
 
 > Commercial use: this repository is published for portfolio/demo evaluation. Commercial use or resale requires written permission. See `COMMERCIAL_USE.md`.
 
+## Screenshot
+
+![Douyin Ops Agent dashboard](assets/screenshots/dashboard.png)
 
 This repository is the first runnable scaffold for the Douyin Ops Agent landing plan.
 
